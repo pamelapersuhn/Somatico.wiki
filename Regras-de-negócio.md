@@ -2,7 +2,7 @@
 
 | ID | Regra de Negócio | Entradas do Usuário | Saídas do Sistema |
 |----|------------------|---------------------|-------------------|
-| 1  | Para acessar funcionalidades, o usuário deve estar autenticado via JWT. | Token JWT no header Authorization | Permite acesso aos endpoints protegidos ou retorna erro 401/403 |
+| 1  | Para acessar funcionalidades, o usuário deve estar autenticado via JWT (JSON Web Token). | Token JWT no header Authorization | Permite acesso aos endpoints protegidos ou retorna erro 401/403 |
 | 2  | Professores e alunos devem se registrar com nome, email e senha únicos. | nome, email, senha | Cadastro realizado ou erro de email já cadastrado |
 | 3  | Login exige email, senha e role (professor/aluno). | email, senha, role | Retorna token JWT ou erro de credenciais inválidas |
 | 4  | Professor pode criar aulas para alunos. | titulo, descricao, alunoId (com token de professor) | Aula criada ou erro de autenticação/autorização |
