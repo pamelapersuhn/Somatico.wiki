@@ -1,1 +1,1 @@
-[Casos de teste](url)
+[Casos de teste](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Casos-de-teste)
