@@ -1,5 +1,3 @@
-# Casos de Teste - API SOMATICO
-
 | ID do Caso de Teste | Modelo de Request (endpoint/método/body/header) | Resultado Esperado |
 |---------------------|-------------------------------------------------|-------------------|
 | 1 | `GET /api/aulas`<br>Header: Authorization: Bearer [token válido] | Lista de aulas do aluno |
