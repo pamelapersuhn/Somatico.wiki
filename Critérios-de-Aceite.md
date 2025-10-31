@@ -1,0 +1,7 @@
+- Usuário só acessa endpoints protegidos se estiver autenticado (JWT válido).
+- Email deve ser único para cadastro de professor/aluno.
+- Login só é permitido com credenciais válidas e role correta.
+- Professor só pode criar aulas e atividades se estiver autenticado como professor.
+- Aluno só pode consultar suas próprias aulas.
+- Mensagens só podem ser enviadas/consultadas por usuários autenticados.
+- Erros são retornados com status code e mensagem adequada.
