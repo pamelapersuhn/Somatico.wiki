@@ -1,5 +1,3 @@
-# Regras de Negócio - API SOMATICO
-
 | ID | Regra de Negócio | Entradas do Usuário | Saídas do Sistema |
 |----|------------------|---------------------|-------------------|
 | 1  | Para acessar funcionalidades, o usuário deve estar autenticado via JWT (JSON Web Token). | Token JWT no header Authorization | Permite acesso aos endpoints protegidos ou retorna erro 401/403 |
