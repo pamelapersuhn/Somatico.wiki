@@ -15,3 +15,5 @@ _Nossa plataforma conecta professores, alunos e amantes da música, oferecendo u
 [User stories](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/User-Stories)
 
 [Épicos](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/%C3%89picos)
+
+[Plano de testes](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Plano-de-teste)
