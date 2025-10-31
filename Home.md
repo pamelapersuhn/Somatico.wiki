@@ -1,12 +1,12 @@
 **RESUMO - SÓMATICO​**
 
-Plataforma de controle de atividades online, com foco em cursos de música - instrumentos musicais ou voz, que requerem prática via repetição.​
+Plataforma de controle de atividades online, com foco em cursos de música - instrumentos musicais ou voz, que requerem prática via repetição.​ Nossa plataforma conecta professores, alunos e amantes da música, oferecendo uma experiência prática e transformadora no aprendizado musical. No escopo dessa API há mais funcionalidades, porém foram reduzidas para que pudesse ser atendido o prazo.
 
-**Problema que resolve​**
+**Problema que essa API resolve​**
 
 Há um alto nível de evasão ou desistências, daqueles que iniciam o aprendizado de alguma habilidade musical. As dificuldades, falta de motivação e disciplina – especialmente no início do aprendizado, tornam o aluno mais propenso à desistência.​​
 
-_Nossa plataforma conecta professores, alunos e amantes da música, oferecendo uma experiência prática e transformadora no aprendizado musical”​_
+
 
 [Regra de negócio](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Regras-de-neg%C3%B3cio)
 
