@@ -1,7 +1,9 @@
 **RESUMO - SÓMATICO​**
+
 Plataforma de controle de atividades online, com foco em cursos de música - instrumentos musicais ou voz, que requerem prática via repetição.​
 
 **Problema que resolve​**
+
 Há um alto nível de evasão ou desistências, daqueles que iniciam o aprendizado de alguma habilidade musical. As dificuldades, falta de motivação e disciplina – especialmente no início do aprendizado, tornam o aluno mais propenso à desistência.​​
 
 _Nossa plataforma conecta professores, alunos e amantes da música, oferecendo uma experiência prática e transformadora no aprendizado musical”​_
