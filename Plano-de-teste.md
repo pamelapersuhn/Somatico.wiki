@@ -4,13 +4,13 @@ Baseado na ISO-29119-3.
 
 1. Épico e Estimativa Geral de Esforço em Testes
 
-•	Autenticação e autorização de usuários – 4h
+## ## •	Autenticação e autorização de usuários – 4h
 
-•	Gestão de professores e alunos – 4h
+## ## •	Gestão de professores e alunos – 4h
 
-•	Gestão de aulas e atividades – 4h
+## ## •	Gestão de aulas e atividades – 4h
 
-•	Comunicação entre professor e aluno – 3h 
+## ## •	Comunicação entre professor e aluno – 3h 
 
 
 2. User Stories e Estimativa de Esforço em Testes
