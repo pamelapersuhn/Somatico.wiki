@@ -1,58 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="pt-br">
+
+<html lang="" xml:lang="" xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<meta charset="UTF-8">
-<title>Plano de Testes</title>
+<meta charset="utf-8">
+<meta content="pandoc" name="generator"/>
+<meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
+<title>Plano de testes</title>
 <style>
-body {
-  font-family: Arial, sans-serif;
-  margin: 40px;
-  line-height: 1.6;
-  color: #333;
-  background-color: #fafafa;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-bottom: 20px;
-  font-size: 14px;
-}
-th, td {
-  border: 1px solid #ccc;
-  padding: 8px;
-  text-align: left;
-}
-th {
-  background-color: #f4f4f4;
-  font-weight: bold;
-}
-h1, h2, h3 {
-  color: #0056b3;
-}
-code {
-  background-color: #eee;
-  padding: 2px 4px;
-  border-radius: 3px;
-  font-family: monospace;
-}
-blockquote {
-  background-color: #f0f8ff;
-  border-left: 5px solid #0078d7;
-  padding: 10px;
-  margin: 20px 0;
-}
-</style>
-</head>
-<body>
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
-<head>
-  <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>Plano de testes</title>
-  <style>
     html {
       line-height: 1.5;
       font-family: Georgia, serif;
@@ -201,7 +156,7 @@ blockquote {
     ul.task-list{list-style: none;}
     .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
-</head>
+</meta></head>
 <body>
 <p><strong>Plano e Estratégia</strong></p>
 <p><strong>de Testes Adaptada</strong></p>
@@ -217,9 +172,9 @@ blockquote {
 Testes</strong></p>
 <table>
 <colgroup>
-<col style="width: 16%" />
-<col style="width: 62%" />
-<col style="width: 21%" />
+<col style="width: 16%"/>
+<col style="width: 62%"/>
+<col style="width: 21%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -278,10 +233,10 @@ usuário.</td>
 sistema.</strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -334,10 +289,10 @@ sistema.</strong></p>
 sistema.</strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -390,10 +345,10 @@ sistema.</strong></p>
 funcionalidades protegidas.</strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -431,14 +386,14 @@ funcionalidades protegidas.</strong></p>
 </tbody>
 </table>
 <p><strong>US-04: Como professor, quero criar aulas para meus
-alunos.<br />
+alunos.<br/>
 </strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -476,14 +431,14 @@ alunos.<br />
 </tbody>
 </table>
 <p><strong>US-05: Como professor, quero adicionar atividades nas aulas
-que criei.<br />
+que criei.<br/>
 </strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -521,14 +476,14 @@ que criei.<br />
 </tr>
 </tbody>
 </table>
-<p><strong>US-06: Como aluno, quero consultar minhas aulas.<br />
+<p><strong>US-06: Como aluno, quero consultar minhas aulas.<br/>
 </strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -569,14 +524,14 @@ vinculada</td>
 </tbody>
 </table>
 <p><strong>US-07: Como usuário, quero enviar mensagens para outro
-usuário.<br />
+usuário.<br/>
 </strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -614,14 +569,14 @@ usuário.<br />
 </tbody>
 </table>
 <p><strong>US-08: Como usuário, quero consultar o histórico de mensagens
-com outro usuário.<br />
+com outro usuário.<br/>
 </strong></p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -667,9 +622,9 @@ esperado (ex: aluno em endpoint de professor) - OK</p></li>
 <p><strong>5. Testes Não-Funcionais</strong></p>
 <table>
 <colgroup>
-<col style="width: 24%" />
-<col style="width: 46%" />
-<col style="width: 28%" />
+<col style="width: 24%"/>
+<col style="width: 46%"/>
+<col style="width: 28%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -703,10 +658,10 @@ requisições.</td>
 <p>Definir aqui.</p>
 <table>
 <colgroup>
-<col style="width: 9%" />
-<col style="width: 40%" />
-<col style="width: 26%" />
-<col style="width: 23%" />
+<col style="width: 9%"/>
+<col style="width: 40%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -728,10 +683,10 @@ requisições.</td>
 <p><strong>7. Mapeamento dos Dados de Teste</strong></p>
 <table>
 <colgroup>
-<col style="width: 22%" />
-<col style="width: 34%" />
-<col style="width: 24%" />
-<col style="width: 18%" />
+<col style="width: 22%"/>
+<col style="width: 34%"/>
+<col style="width: 24%"/>
+<col style="width: 18%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -753,9 +708,9 @@ requisições.</td>
 <p><strong>8. Defeitos Conhecidos</strong></p>
 <table>
 <colgroup>
-<col style="width: 12%" />
-<col style="width: 67%" />
-<col style="width: 20%" />
+<col style="width: 12%"/>
+<col style="width: 67%"/>
+<col style="width: 20%"/>
 </colgroup>
 <thead>
 <tr class="header">
@@ -772,8 +727,5 @@ requisições.</td>
 </tr>
 </tbody>
 </table>
-</body>
-</html>
-
 </body>
 </html>
