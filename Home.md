@@ -14,6 +14,6 @@ Há um alto nível de evasão ou desistências, daqueles que iniciam o aprendiza
 
 [Critérios de aceite](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Crit%C3%A9rios-de-Aceite)
 
-[User stories e Épicos](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/User-Stories)
+[User stories e Épicos](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/User-Stories-e-%C3%89picos)
 
 [Plano de testes](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Plano-de-teste)
