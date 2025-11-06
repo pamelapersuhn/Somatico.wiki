@@ -16,4 +16,4 @@ Há um alto nível de evasão ou desistências, daqueles que iniciam o aprendiza
 
 [User stories e Épicos](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/User-Stories-e-%C3%89picos)
 
-[Plano de testes](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Plano-de-teste)
+[Plano de testes](https://github.com/pamelapersuhn/ProjetoFinal2/wiki/Plano-de-Testes)
