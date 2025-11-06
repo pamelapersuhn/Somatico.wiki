@@ -1,4 +1,0 @@
-- Autenticação e autorização de usuários
-- Gestão de professores e alunos
-- Gestão de aulas e atividades
-- Comunicação entre professor e aluno
