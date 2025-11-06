@@ -7,8 +7,7 @@
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
 </meta></head>
 <body>
-<p><strong>Plano e Estratégia</strong></p>
-<p><strong>de Testes Adaptada</strong></p>
+<p><strong>Plano de Testes</strong></p>
 <p>Baseado na ISO-29119-3.</p>
 <p><strong>1. Épico e Estimativa Geral de Esforço em Testes</strong></p>
 <ul>
