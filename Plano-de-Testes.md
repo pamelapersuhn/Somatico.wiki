@@ -7,7 +7,9 @@
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
 </meta></head>
 <body>
-<p><strong>Plano de Testes - Baseado na ISO-29119-3.</strong></p>
+<p><strong>Plano e Estratégia</strong></p>
+<p><strong>de Testes Adaptada</strong></p>
+<p>Baseado na ISO-29119-3.</p>
 <p><strong>1. Épico e Estimativa Geral de Esforço em Testes</strong></p>
 <ul>
 <li><p>Autenticação e autorização de usuários – 4h</p></li>
@@ -491,13 +493,13 @@ tratamento de limites.</td>
 <td>Teste de desempenho</td>
 <td>Avaliar tempo de resposta dos endpoints sob carga (muitos usuários
 simultâneos).</td>
-<td></td>
+<td>API não deve apresentar lentidão</td>
 </tr>
 <tr class="odd">
 <td>Teste de escalabilidade</td>
 <td>Verificar comportamento da API com aumento progressivo de dados e
 requisições.</td>
-<td></td>
+<td>API deve suportar vários usuários logados ao mesmo tempo</td>
 </tr>
 </tbody>
 </table>
