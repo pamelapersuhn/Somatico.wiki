@@ -1,10 +1,12 @@
 **Plano de Testes -**  Baseado na ISO-29119-3.
 
 1. **Épico e Estimativa Geral de Esforço em Testes**
+
 - Autenticação e autorização de usuários – 4h
 - Gestão de professores e alunos – 4h
 - Gestão de aulas e atividades – 4h
 - Comunicação entre professor e aluno – 3h
+
 1. **User Stories e Estimativa de Esforço em Testes**
 
 | **Código** | **Descrição** | **Esforço** |
@@ -17,6 +19,7 @@
 | **US-06** | Como aluno, quero consultar minhas aulas. | 1h |
 | **US-07** | Como usuário, quero enviar mensagens para outro usuário. | 2h |
 | **US-08** | Como usuário, quero consultar o histórico de mensagens com outro usuário. | 1h |
+
 1. **Condições de Teste e Camadas**
 
 **US-01: Como professor, quero me registrar para acessar o sistema.**
@@ -93,12 +96,15 @@
 | **CT-33** | Validar o histórico de mensagens entre aluno e professor | Consulta ok | API |
 | **CT-34** | Validar a consulta de mensagens sem estar autenticado | Consulta não permitida | API |
 | **CT-35** | Validar consulta de uma mensagem que não existe | Não retornar nada | API |
+
 1. **Missões de Teste Exploratório**
+
 2. Acessar endpoint protegido sem token JWT - OK
 3. Acessar endpoint protegido com token JWT inválido ou expirado - OK
 4. Usar métodos HTTP errados nos endpoints (ex: GET em /api/professor/register). - OK
 5. Enviar payloads com tipos de dados errados (ex: string em vez de integer) - OK
 6. Tentar acessar endpoints com usuário de role diferente do esperado (ex: aluno em endpoint de professor) - OK
+
 7. **Testes Não-Funcionais**
 
 | **Tipo** | **Teste** | **Resultado Esperado** |
@@ -106,6 +112,7 @@
 | Teste de limites | Enviar payloads muito grandes ou muitos registros para verificar tratamento de limites. | Essa validação não foi implementada pela IA |
 | Teste de desempenho | Avaliar tempo de resposta dos endpoints sob carga (muitos usuários simultâneos). | API não deve apresentar lentidão |
 | Teste de escalabilidade | Verificar comportamento da API com aumento progressivo de dados e requisições. | API deve suportar vários usuários logados ao mesmo tempo |
+
 1. **Automação de Testes**
 
 | **ID** | **Condição** | **Resultado Esperado** | **Camada** |
@@ -134,11 +141,13 @@
 | 22 | Validar professor consultando suas mensagens | Deve retornar status 200 e listar as mensagens do professor | API |
 | 23 | Validar registro de Aluno | Validar que o status é 201 | Perfomance |
 | 24 | Validar registro de professor | Validar que o status é 201 | Perfomance |
+
 1. **Mapeamento dos Dados de Teste**
 
 | **Dado** | **Tipo** | **Responsável** | **Status** |
 | --- | --- | --- | --- |
 |  |  |  |  |
+
 1. **Defeitos Conhecidos**
 
 | **ID** | **Defeito** | **Camada** |
