@@ -1,578 +1,149 @@
-<!DOCTYPE html>
+**Plano de Testes -**  Baseado na ISO-29119-3.
 
-<html lang="" xml:lang="" xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta charset="utf-8">
-<meta content="pandoc" name="generator"/>
-<meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-</meta></head>
-<body>
-<p><strong>Plano de Testes - Baseado na ISO-29119-3</strong></p>
-<p><strong>1. Épico e Estimativa Geral de Esforço em Testes</strong></p>
-<ul>
-<li><p>Autenticação e autorização de usuários – 4h</p></li>
-<li><p>Gestão de professores e alunos – 4h</p></li>
-<li><p>Gestão de aulas e atividades – 4h</p></li>
-<li><p>Comunicação entre professor e aluno – 3h</p></li>
-</ul>
-<p><strong>2. User Stories e Estimativa de Esforço em
-Testes</strong></p>
-<table>
-<colgroup>
-<col style="width: 16%"/>
-<col style="width: 62%"/>
-<col style="width: 21%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>Código</th>
-<th>Descrição</th>
-<th>Esforço</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>US-01</td>
-<td>Como professor, quero me registrar para acessar o sistema.</td>
-<td>2h</td>
-</tr>
-<tr class="even">
-<td>US-02</td>
-<td>Como aluno, quero me registrar para acessar o sistema.</td>
-<td>2h</td>
-</tr>
-<tr class="odd">
-<td>US-03</td>
-<td>Como usuário, quero fazer login para acessar funcionalidades
-protegidas.</td>
-<td>1h</td>
-</tr>
-<tr class="even">
-<td>US-04</td>
-<td>Como professor, quero criar aulas para meus alunos.</td>
-<td>2h</td>
-</tr>
-<tr class="odd">
-<td>US-05</td>
-<td>Como professor, quero adicionar atividades nas aulas que criei.</td>
-<td>2h</td>
-</tr>
-<tr class="even">
-<td>US-06</td>
-<td>Como aluno, quero consultar minhas aulas.</td>
-<td>1h</td>
-</tr>
-<tr class="odd">
-<td>US-07</td>
-<td>Como usuário, quero enviar mensagens para outro usuário.</td>
-<td>2h</td>
-</tr>
-<tr class="even">
-<td>US-08</td>
-<td>Como usuário, quero consultar o histórico de mensagens com outro
-usuário.</td>
-<td>1h</td>
-</tr>
-</tbody>
-</table>
-<p><strong>3. Condições de Teste e Camadas</strong></p>
-<p><strong>US-01: Como professor, quero me registrar para acessar o
-sistema.</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-01</td>
-<td>Validar registro de professor com email e senha correto</td>
-<td>Registro ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-02</td>
-<td>Validar registro de professor com email incorreto</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-03</td>
-<td>Validar registro de professor com senha incorreta</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-04</td>
-<td>Validar registro de professor com email já cadastrado</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-05</td>
-<td>Validar registro de professor com campos obrigatórios vazio</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-06</td>
-<td>Validar registro de professor com campos obrigatórios faltando</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-02: Como aluno, quero me registrar para acessar o
-sistema.</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-07</td>
-<td>Validar registro de aluno com email e senha correto</td>
-<td>Registro ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-08</td>
-<td>Validar registro de aluno com email incorreto</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-09</td>
-<td>Validar registro de aluno com senha incorreta</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-10</td>
-<td>Validar registro de aluno com email já cadastrado</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-11</td>
-<td>Validar registro de aluno com campos obrigatórios vazio</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-12</td>
-<td>Validar registro de aluno com campos obrigatórios faltando</td>
-<td>Registro não ok</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-03: Como usuário, quero fazer login para acessar
-funcionalidades protegidas.</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-13</td>
-<td>Validar login com usuários que existe</td>
-<td>Login ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-14</td>
-<td>Validar login com usuário que não existe</td>
-<td>Login não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-15</td>
-<td>Validar login na criação de aula com login com role ‘aluno’</td>
-<td>Acesso não permitido</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-16</td>
-<td>Validar login com uma role que não existe</td>
-<td>Acesso não permitido</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-04: Como professor, quero criar aulas para meus
-alunos.<br/>
-</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-17</td>
-<td>Validar criação de aula com login com role ‘professor’</td>
-<td>Criação ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-18</td>
-<td>Validar criação de aula para aluno que existe</td>
-<td>Criação ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-19</td>
-<td>Validar criação de aula para aluno que não existe</td>
-<td>Criação não ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-20</td>
-<td>Validar criação de aula pelo aluno</td>
-<td>Ação não permitida</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-05: Como professor, quero adicionar atividades nas aulas
-que criei.<br/>
-</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-21</td>
-<td>Validar adição de atividades na aula com login com role ‘aluno’</td>
-<td>Não permitido</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-22</td>
-<td>Validar adição de atividades na aula com login com role
-‘professor’</td>
-<td>Adição ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-23</td>
-<td>Validar adição de atividades para aluno que não existe</td>
-<td>Esse teste não é possível ser realizado</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-24</td>
-<td>Validar adição de atividade em aula que não existe</td>
-<td>Adição não realizada</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-06: Como aluno, quero consultar minhas aulas.<br/>
-</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-25</td>
-<td>Validar consulta de aulas vinculadas para aluno com o login do
-aluno</td>
-<td>Consulta ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-26</td>
-<td>Validar consulta de aulas vinculadas para aluno com o login de
-professor</td>
-<td>Consulta não ok</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-27</td>
-<td>Validar aluno consultar aula de outro aluno</td>
-<td>Esse teste não é possível ser realizado</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-28</td>
-<td>Validar consulta de aulas para aluno que ainda nao possui aula
-vinculada</td>
-<td>Não deve trazer nada</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-07: Como usuário, quero enviar mensagens para outro
-usuário.<br/>
-</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-29</td>
-<td>Validar o envio de mensagem para o Aluno com login de professor</td>
-<td>Mensagem enviada</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-30</td>
-<td>Validar o envio de mensagem para o Professor com login de aluno</td>
-<td>Mensagem enviada</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-31</td>
-<td>Validar o envio de mensagem para usuário que não existe</td>
-<td>Mensagem não enviada</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-32</td>
-<td>Validar o envio de mensagem sem texto</td>
-<td>Mensagem enviada</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>US-08: Como usuário, quero consultar o histórico de mensagens
-com outro usuário.<br/>
-</strong></p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>CT-33</td>
-<td>Validar o histórico de mensagens entre aluno e professor</td>
-<td>Consulta ok</td>
-<td>API</td>
-</tr>
-<tr class="even">
-<td>CT-34</td>
-<td>Validar a consulta de mensagens sem estar autenticado</td>
-<td>Consulta não permitida</td>
-<td>API</td>
-</tr>
-<tr class="odd">
-<td>CT-35</td>
-<td>Validar consulta de uma mensagem que não existe</td>
-<td>Não retornar nada</td>
-<td>API</td>
-</tr>
-</tbody>
-</table>
-<p><strong>4. Missões de Teste Exploratório</strong></p>
-<ol type="1">
-<li><p>Acessar endpoint protegido sem token JWT - OK</p></li>
-<li><p>Acessar endpoint protegido com token JWT inválido ou expirado -
-OK</p></li>
-<li><p>Usar métodos HTTP errados nos endpoints (ex: GET em
-/api/professor/register). - OK</p></li>
-<li><p>Enviar payloads com tipos de dados errados (ex: string em vez de
-integer) - OK</p></li>
-<li><p>Tentar acessar endpoints com usuário de role diferente do
-esperado (ex: aluno em endpoint de professor) - OK</p></li>
-</ol>
-<p><strong>5. Testes Não-Funcionais</strong></p>
-<table>
-<colgroup>
-<col style="width: 24%"/>
-<col style="width: 46%"/>
-<col style="width: 28%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>Tipo</th>
-<th>Teste</th>
-<th>Resultado Esperado</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Teste de limites</td>
-<td>Enviar payloads muito grandes ou muitos registros para verificar
-tratamento de limites.</td>
-<td>Essa validação não foi implementada pela IA</td>
-</tr>
-<tr class="even">
-<td>Teste de desempenho</td>
-<td>Avaliar tempo de resposta dos endpoints sob carga (muitos usuários
-simultâneos).</td>
-<td>API não deve apresentar lentidão</td>
-</tr>
-<tr class="odd">
-<td>Teste de escalabilidade</td>
-<td>Verificar comportamento da API com aumento progressivo de dados e
-requisições.</td>
-<td>API deve suportar vários usuários logados ao mesmo tempo</td>
-</tr>
-</tbody>
-</table>
-<p><strong>6. Automação de Testes</strong></p>
-<p>Definir aqui.</p>
-<table>
-<colgroup>
-<col style="width: 9%"/>
-<col style="width: 40%"/>
-<col style="width: 26%"/>
-<col style="width: 23%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Condição</th>
-<th>Resultado Esperado</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p><strong>7. Mapeamento dos Dados de Teste</strong></p>
-<table>
-<colgroup>
-<col style="width: 22%"/>
-<col style="width: 34%"/>
-<col style="width: 24%"/>
-<col style="width: 18%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>Dado</th>
-<th>Tipo</th>
-<th>Responsável</th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p><strong>8. Defeitos Conhecidos</strong></p>
-<table>
-<colgroup>
-<col style="width: 12%"/>
-<col style="width: 67%"/>
-<col style="width: 20%"/>
-</colgroup>
-<thead>
-<tr class="header">
-<th>ID</th>
-<th>Defeito</th>
-<th>Camada</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-</body>
-</html>
+1. **Épico e Estimativa Geral de Esforço em Testes**
+- Autenticação e autorização de usuários – 4h
+- Gestão de professores e alunos – 4h
+- Gestão de aulas e atividades – 4h
+- Comunicação entre professor e aluno – 3h
+1. **User Stories e Estimativa de Esforço em Testes**
+
+| **Código** | **Descrição** | **Esforço** |
+| --- | --- | --- |
+| **US-01** | Como professor, quero me registrar para acessar o sistema. | 2h |
+| **US-02** | Como aluno, quero me registrar para acessar o sistema. | 2h |
+| **US-03** | Como usuário, quero fazer login para acessar funcionalidades protegidas. | 1h |
+| **US-04** | Como professor, quero criar aulas para meus alunos. | 2h |
+| **US-05** | Como professor, quero adicionar atividades nas aulas que criei. | 2h |
+| **US-06** | Como aluno, quero consultar minhas aulas. | 1h |
+| **US-07** | Como usuário, quero enviar mensagens para outro usuário. | 2h |
+| **US-08** | Como usuário, quero consultar o histórico de mensagens com outro usuário. | 1h |
+1. **Condições de Teste e Camadas**
+
+**US-01: Como professor, quero me registrar para acessar o sistema.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-01** | Validar registro de professor com email e senha correto | Registro ok | API |
+| **CT-02** | Validar registro de professor com email incorreto | Registro não ok | API |
+| **CT-03** | Validar registro de professor com senha incorreta | Registro não ok | API |
+| **CT-04** | Validar registro de professor com email já cadastrado | Registro não ok | API |
+| **CT-05** | Validar registro de professor com campos obrigatórios vazio | Registro não ok | API |
+| **CT-06** | Validar registro de professor com campos obrigatórios faltando | Registro não ok | API |
+
+**US-02: Como aluno, quero me registrar para acessar o sistema.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-07** | Validar registro de aluno com email e senha correto | Registro ok | API |
+| **CT-08** | Validar registro de aluno com email incorreto | Registro não ok | API |
+| **CT-09** | Validar registro de aluno com senha incorreta | Registro não ok | API |
+| **CT-10** | Validar registro de aluno com email já cadastrado | Registro não ok | API |
+| **CT-11** | Validar registro de aluno com campos obrigatórios vazio | Registro não ok | API |
+| **CT-12** | Validar registro de aluno com campos obrigatórios faltando | Registro não ok | API |
+
+**US-03: Como usuário, quero fazer login para acessar funcionalidades protegidas.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-13** | Validar login com usuários que existe | Login ok | API |
+| **CT-14** | Validar login com usuário que não existe | Login não ok | API |
+| **CT-15** | Validar login na criação de aula com login com role ‘aluno’ | Acesso não permitido | API |
+| **CT-16** | Validar login com uma role que não existe | Acesso não permitido | API |
+
+**US-04: Como professor, quero criar aulas para meus alunos.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-17** | Validar criação de aula com login com role ‘professor’ | Criação ok | API |
+| **CT-18** | Validar criação de aula para aluno que existe | Criação ok | API |
+| **CT-19** | Validar criação de aula para aluno que não existe | Criação não ok | API |
+| **CT-20** | Validar criação de aula pelo aluno | Ação não permitida | API |
+
+**US-05: Como professor, quero adicionar atividades nas aulas que criei.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-21** | Validar adição de atividades na aula com login com role ‘aluno’ | Não permitido | API |
+| **CT-22** | Validar adição de atividades na aula com login com role ‘professor’ | Adição ok | API |
+| **CT-23** | Validar adição de atividades para aluno que não existe | Esse teste não é possível ser realizado | API |
+| **CT-24** | Validar adição de atividade em aula que não existe | Adição não realizada | API |
+
+**US-06: Como aluno, quero consultar minhas aulas.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-25** | Validar consulta de aulas vinculadas para aluno com o login do aluno | Consulta ok | API |
+| **CT-26** | Validar consulta de aulas vinculadas para aluno com o login de professor | Consulta não ok | API |
+| **CT-27** | Validar aluno consultar aula de outro aluno | Esse teste não é possível ser realizado | API |
+| **CT-28** | Validar consulta de aulas para aluno que ainda nao possui aula vinculada | Não deve trazer nada | API |
+
+**US-07: Como usuário, quero enviar mensagens para outro usuário.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-29** | Validar o envio de mensagem para o Aluno com login de professor | Mensagem enviada | API |
+| **CT-30** | Validar o envio de mensagem para o Professor com login de aluno | Mensagem enviada | API |
+| **CT-31** | Validar o envio de mensagem para usuário que não existe | Mensagem não enviada | API |
+| **CT-32** | Validar o envio de mensagem sem texto | Mensagem enviada | API |
+
+**US-08: Como usuário, quero consultar o histórico de mensagens com outro usuário.**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| **CT-33** | Validar o histórico de mensagens entre aluno e professor | Consulta ok | API |
+| **CT-34** | Validar a consulta de mensagens sem estar autenticado | Consulta não permitida | API |
+| **CT-35** | Validar consulta de uma mensagem que não existe | Não retornar nada | API |
+1. **Missões de Teste Exploratório**
+2. Acessar endpoint protegido sem token JWT - OK
+3. Acessar endpoint protegido com token JWT inválido ou expirado - OK
+4. Usar métodos HTTP errados nos endpoints (ex: GET em /api/professor/register). - OK
+5. Enviar payloads com tipos de dados errados (ex: string em vez de integer) - OK
+6. Tentar acessar endpoints com usuário de role diferente do esperado (ex: aluno em endpoint de professor) - OK
+7. **Testes Não-Funcionais**
+
+| **Tipo** | **Teste** | **Resultado Esperado** |
+| --- | --- | --- |
+| Teste de limites | Enviar payloads muito grandes ou muitos registros para verificar tratamento de limites. | Essa validação não foi implementada pela IA |
+| Teste de desempenho | Avaliar tempo de resposta dos endpoints sob carga (muitos usuários simultâneos). | API não deve apresentar lentidão |
+| Teste de escalabilidade | Verificar comportamento da API com aumento progressivo de dados e requisições. | API deve suportar vários usuários logados ao mesmo tempo |
+1. **Automação de Testes**
+
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+| --- | --- | --- | --- |
+| 1 | **Validar registro de professor com email e senha correto** | Deve retornar 201 Professor registrado com sucesso! | API |
+| 2 | Validar registro de professor com email incorreto | Deve retornar 400 Email já cadastrado! | API |
+| 3 | **Validar registro de aluno com email e senha correto** | Deve retornar 201 Aluno registrado com sucesso! | API |
+| 4 | Validar registro de aluno com email incorreto | Deve retornar 400 Email já cadastrado! | API |
+| 5 | **Validar login com usuários que existe** | Login de Aluno: Deve retornar 200 com token em string quando usar credenciais validas! | API |
+| 6 | **Validar login com uma role que não existe** | Login de Aluno: Deve retornar 400 Role inválido! | API |
+| 7 | **Validar login com usuários com uma senha errada** | Login de Aluno: Deve retornar 401 Credenciais inválidas! | API |
+| 8 | **Validar login de professor** | Login de Professor: Deve retornar 200 com token em string quando usar credenciais validas! | API |
+| 9 | Validar login de professor com role invalida | Login de Professor: Deve retornar 400 Role inválido! | API |
+| 10 | Validar login de professor com senha errada | Login de Professor: Deve retornar 401 Credenciais invalidas! | API |
+| 11 | Validar criação de aula pelo professor | Deve retornar sucesso com 201 Aula criada | API |
+| 12 | Validar criação de aula pelo professor sem estar logado | Deve retornar 401 Não autenticado | API |
+| 13 | Validar usuario aluno tentando criar aula | Deve retornar 403 Acesso negado | API |
+| 14 | Validar professor adicionando atividade nas aulas | Deve retornar sucesso com 201 Atividade criada | API |
+| 15 | Validar professor adicionando atividade em uma aula que não existe | Deve retornar 404 Aula não encontrada | API |
+| 16 | Validar aluno tentando adicionar atividade nas aulas | Deve retornar 403 Acesso negado | API |
+| 17 | Validar aluno consultando a aula | Deve retornar status 200 e listar as aulas dos alunos | API |
+| 18 | Validar aluno consultando a aula sem estar autenticado | Deve retornar status 401 Não autenticado | API |
+| 19 | Validar professor enviando mensagem para o aluno | Deve retornar sucesso com 201 Mensagem enviada | API |
+| 20 | Validar aluno enviando mensagem para o professor | Deve retornar 201 Mensagem Enviada | API |
+| 21 | Validar aluno consultando suas mensagens | Deve retornar status 200 e listar as mensagens do aluno | API |
+| 22 | Validar professor consultando suas mensagens | Deve retornar status 200 e listar as mensagens do professor | API |
+| 23 | Validar registro de Aluno | Validar que o status é 201 | Perfomance |
+| 24 | Validar registro de professor | Validar que o status é 201 | Perfomance |
+1. **Mapeamento dos Dados de Teste**
+
+| **Dado** | **Tipo** | **Responsável** | **Status** |
+| --- | --- | --- | --- |
+|  |  |  |  |
+1. **Defeitos Conhecidos**
+
+| **ID** | **Defeito** | **Camada** |
+| --- | --- | --- |
+| 1 | **API não está validando registro de professor com email incorreto**  | API |
+| 2 | **API não está validando registro de professor com campos obrigatórios vazio**  | API |
+| 3 | Melhorar retorno do endpoint api/mensagens | API |
+| 4 | **Validar campo texto da mensagem e não deixar enviar vazio**  | API |
